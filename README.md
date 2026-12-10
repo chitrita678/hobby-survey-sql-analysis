@@ -22,6 +22,7 @@ The numbers come from published public reports, not from a survey I ran myself:
 - `hobby_survey_dump.sql`: database tables and data (import this to recreate the database)
 - `hobby_survey_queries.sql`: all 30 queries with comments
 - `analysis.ipynb`: Python notebook with the chart
+- `pandas_exercises.ipynb`: 20 Pandas exercises on filtering, grouping and merging (with SQL equivalents).
 
 ## How to run
 
